@@ -1,0 +1,5 @@
+{
+  "name": "AI Resume Architect",
+  "description": "A professional resume builder that uses Gemini AI to enhance content and formats it into a clean, ATS-friendly single-page design.",
+  "requestFramePermissions": []
+}
